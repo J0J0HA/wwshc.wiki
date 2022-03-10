@@ -1,4 +1,3 @@
-# How to: Cache
 ## Why and where caching is used
 Caching is implemented to reduce load time when you reuse functions like `.groups_list()`.
 It is in every function that returns a static value directly from wws, like `Agent.user_getBy*()`, `Agent.classes_list()` and so on.
